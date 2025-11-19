@@ -1,0 +1,41 @@
+body {
+    background: #eef1f7;
+    color: #333;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    background: #1565c0;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.content {
+    margin: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+}
+
+.resaltado {
+    color: #c2185b;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+img {
+    margin-top: 15px;
+    border: 2px solid #aaa;
+}
